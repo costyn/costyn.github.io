@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Splendida LED Art Firmware Updater</title>
+    <title>Uzumaru Firmware Installer</title>
     <link rel="stylesheet" href="style.css">
     <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
 </head>
@@ -12,48 +12,55 @@
 <body>
     <div class="container">
         <header>
-            <h1>Splendida LED Art</h1>
-            <h2>Firmware Updater</h2>
+            <h1>Uzumaru</h1>
+            <h2>Firmware installer</h2>
         </header>
 
         <main>
             <div class="content-section">
 
                 <div class="update-section">
-                    <h3>Update Your Device</h3>
-                    <p>Connect your Splendida LED Art piece to update to the latest firmware: v1.0.0.</p>
-
-                    <!-- ESP Web Tools will be inserted here -->
-                    <div id="firmware-update">
-                        <esp-web-install-button manifest="https://costyn.github.io/esp-web-tools/manifest.json">
-                        </esp-web-install-button>
-                    </div>
+                    <h3>Update your lamp</h3>
+                    <p>Installs Uzumaru <span class="version">v3.1.1</span> over USB. The installer picks the
+                        right firmware for your lamp's controller (Atom Lite or Atom S3 Lite).</p>
+                    <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+                    <p>What's new: <a href="https://github.com/costyn/Uzumaru/releases">release notes</a>.
+                        More about the lamp: <a href="../uzumaru/">Uzumaru</a>.</p>
                 </div>
 
                 <div class="instructions">
                     <h3>Instructions</h3>
                     <ol>
-                        <li>Please use Chrome or Brave or Arc as a browser</li>
-                        <li>Connect Splendida by USB-C cable to a USB port on this computer</li>
-                        <li>Click "Connect"</li>
-                        <li>Choose the M5Stack device from the list.</li>
-                        <li>Wait for the update to complete.</li>
-                        <li>Your device will restart automatically.</li>
+                        <li>Use Chrome, Edge, Brave or Arc on a computer (not a phone, not Safari or Firefox).</li>
+                        <li>Connect the lamp to this computer with a USB-C cable.</li>
+                        <li>Click "Connect" and choose the lamp from the list (it shows up as a USB serial or
+                            USB JTAG device).</li>
+                        <li>Choose "Install" and wait until it's done. The lamp restarts by itself.</li>
                     </ol>
+                </div>
+
+                <div class="update-section">
+                    <h3>Uzumaru Show</h3>
+                    <p>Show lamps update over the network from their own web page (System, Firmware update).
+                        Use this only for a first install or when a lamp no longer starts. The DMX and network
+                        settings are kept.</p>
+                    <esp-web-install-button manifest="manifest-show.json">
+                        <button slot="activate">Install Uzumaru Show</button>
+                    </esp-web-install-button>
                 </div>
             </div>
 
             <div class="content-section">
                 <div class="image-card">
-                    <img src="splendida.jpeg" alt="Splendida LED Art Device">
+                    <img src="splendida.jpeg" alt="An Uzumaru lamp">
                 </div>
             </div>
         </main>
         <hr />
         <footer>
-            <p>ESP Web Tools is a project by <a href="https://esphome.io/">ESPHome</a>.</p>
-            <p>Development is funded by <a href="https://www.nabucasa.com/">Nabu Casa</a>.</p>
-            <p>ESP Web Tools is <a href="https://github.com/esphome/esp-web-tools">open source</a>.</p>
+            <p>ESP Web Tools is a project by <a href="https://esphome.io/">ESPHome</a>, funded by
+                <a href="https://www.nabucasa.com/">Nabu Casa</a>, and
+                <a href="https://github.com/esphome/esp-web-tools">open source</a>.</p>
         </footer>
     </div>
 </body>
