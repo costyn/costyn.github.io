@@ -1,0 +1,8 @@
+{
+  "version": "3.4.0",
+  "files": {
+    "atoms3": "firmwares/uzumaru-atoms3-3.4.0.bin",
+    "atomlite": "firmwares/uzumaru-atomlite-3.4.0.bin",
+    "show": "firmwares/uzumaru-show-3.4.0.bin"
+  }
+}
