@@ -1,9 +1,9 @@
 {
   "name": "Uzumaru",
-  "version": "3.1.2",
+  "version": "3.2.0",
   "new_install_prompt_erase": false,
   "builds": [
-    {"chipFamily": "ESP32", "parts": [{"path": "firmwares/uzumaru-atomlite-3.1.2-full.bin", "offset": 0}]},
-    {"chipFamily": "ESP32-S3", "parts": [{"path": "firmwares/uzumaru-atoms3-3.1.2-full.bin", "offset": 0}]}
+    {"chipFamily": "ESP32", "parts": [{"path": "firmwares/uzumaru-atomlite-3.2.0-full.bin", "offset": 0}]},
+    {"chipFamily": "ESP32-S3", "parts": [{"path": "firmwares/uzumaru-atoms3-3.2.0-full.bin", "offset": 0}]}
   ]
 }
